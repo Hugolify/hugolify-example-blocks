@@ -2,18 +2,18 @@
 isPage: true
 draft: false
 title: Selected
-description: Add selected items section (posts, expertises, publications…)
+description: Add selected items section (posts…) in grid, list, carousel or scrollsnap.
 icon: check-check
 hero:
   surtitle: Blocks
-  title: Selected sections
-  text: Add selected items section (posts, posts, expertises, publications…).
+  title: Block selected
+  text: Add selected items section (posts…) in grid, list, carousel or scrollsnap.
   ctas:
     - text: Documentation
       url: https://www.hugolify.io/docs/blocks/selected/
       blank: true
     - text: Page code on Github
-      url: https://raw.githubusercontent.com/Hugolify/hugolify-example-blocks/refs/heads/main/content/docs/selected.md
+      url: https://github.com/Hugolify/hugolify-example-blocks/tree/main/content/docs/selected
       blank: true
       link: true
   ui:

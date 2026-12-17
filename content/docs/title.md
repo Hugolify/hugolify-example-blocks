@@ -30,17 +30,7 @@ blocks:
       title: >-
         Quisque eget magna nec nunc scelerisque posuere nec at eros. Nulla
         placerat ipsum pulvinar mauris lacinia, vel consectetur sem
-        ullamcorper. Pellentesque nec nisi nunc. Fusce commodo vehicula tortor,
-        sed convallis purus posuere a. Proin ullamcorper, elit in cursus
-        facilisis, nulla neque convallis libero, nec aliquet lorem ante non
-        eros. Sed convallis enim placerat volutpat molestie. Etiam dictum dictum
-        purus, vitae sagittis urna condimentum quis.
-        
-
-        Aliquam mattis sapien vitae magna aliquet malesuada. Pellentesque
-        fringilla eros eu blandit consequat. Nulla nisl ipsum, venenatis sit amet
-        risus ut, dictum pellentesque dui. Maecenas velit dolor, volutpat vel
-        laoreet in, lacinia quis sem.
+        ullamcorper.
   - type: title
     ui:
       grid: large
@@ -50,17 +40,7 @@ blocks:
       title: >-
         Quisque eget magna nec nunc scelerisque posuere nec at eros. Nulla
         placerat ipsum pulvinar mauris lacinia, vel consectetur sem
-        ullamcorper. Pellentesque nec nisi nunc. Fusce commodo vehicula tortor,
-        sed convallis purus posuere a. Proin ullamcorper, elit in cursus
-        facilisis, nulla neque convallis libero, nec aliquet lorem ante non
-        eros. Sed convallis enim placerat volutpat molestie. Etiam dictum dictum
-        purus, vitae sagittis urna condimentum quis.
-        
-
-        Aliquam mattis sapien vitae magna aliquet malesuada. Pellentesque
-        fringilla eros eu blandit consequat. Nulla nisl ipsum, venenatis sit amet
-        risus ut, dictum pellentesque dui. Maecenas velit dolor, volutpat vel
-        laoreet in, lacinia quis sem.
+        ullamcorper.
   - type: title
     ui:
       grid: medium
@@ -70,17 +50,7 @@ blocks:
       title: >-
         Quisque eget magna nec nunc scelerisque posuere nec at eros. Nulla
         placerat ipsum pulvinar mauris lacinia, vel consectetur sem
-        ullamcorper. Pellentesque nec nisi nunc. Fusce commodo vehicula tortor,
-        sed convallis purus posuere a. Proin ullamcorper, elit in cursus
-        facilisis, nulla neque convallis libero, nec aliquet lorem ante non
-        eros. Sed convallis enim placerat volutpat molestie. Etiam dictum dictum
-        purus, vitae sagittis urna condimentum quis.
-        
-
-        Aliquam mattis sapien vitae magna aliquet malesuada. Pellentesque
-        fringilla eros eu blandit consequat. Nulla nisl ipsum, venenatis sit amet
-        risus ut, dictum pellentesque dui. Maecenas velit dolor, volutpat vel
-        laoreet in, lacinia quis sem.
+        ullamcorper.
   - type: title
     ui:
       grid: small
@@ -90,11 +60,7 @@ blocks:
       title: >-
         Quisque eget magna nec nunc scelerisque posuere nec at eros. Nulla
         placerat ipsum pulvinar mauris lacinia, vel consectetur sem
-        ullamcorper. Pellentesque nec nisi nunc. Fusce commodo vehicula tortor,
-        sed convallis purus posuere a. Proin ullamcorper, elit in cursus
-        facilisis, nulla neque convallis libero, nec aliquet lorem ante non
-        eros. Sed convallis enim placerat volutpat molestie. Etiam dictum dictum
-        purus, vitae sagittis urna condimentum quis.
+        ullamcorper.
 
   # CENTER
   - type: title
