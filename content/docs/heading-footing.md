@@ -4,7 +4,7 @@ draft: false
 title: Heading / footing
 slug: heading-footing
 description: See theming for heading and footing
-icon: heading
+icon: heading-1
 weight: 1
 hero:
   surtitle: Blocks

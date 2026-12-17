@@ -3,7 +3,7 @@ isPage: true
 draft: false
 title: Alert
 description: Add alert section with state
-icon: octagon-alert
+icon: octagon-exclamation-point
 hero:
   surtitle: Blocks
   title: Block alert
@@ -59,7 +59,7 @@ blocks:
       surtitle: Grid container / State warning / With title and icon
     state: warning
     title: Nullam in felis eget enim tincidunt vehicula.
-    icon: triangle-alert
+    icon: triangle-exclamation-point
     text:
       Duis nisl odio, blandit vel quam eget, **blandit dapibus erat**. Nullam
       pretium eleifend lectus, at semper nulla egestas a. Praesent condimentum
@@ -71,7 +71,7 @@ blocks:
       surtitle: Grid container / State danger / With title and icon
     state: danger
     title: Nullam in felis eget enim tincidunt vehicula.
-    icon: octagon-alert
+    icon: octagon-exclamation-point
     text:
       Duis nisl odio, blandit vel quam eget, **blandit dapibus erat**. Nullam
       pretium eleifend lectus, at semper nulla egestas a. Praesent condimentum
